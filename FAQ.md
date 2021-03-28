@@ -9,3 +9,6 @@ No.
 
 # Can I disable some enchantments through configs?
 Config options coming soon™
+
+# Can _I_ port your mod to forge or another version?
+Sure, but please ask first via discussions/issues/curseforge comments first, we might already have it planned :)
