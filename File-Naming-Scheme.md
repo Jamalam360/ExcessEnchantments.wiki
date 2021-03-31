@@ -14,7 +14,7 @@ Example (the mod version from above): `v1.5.3`
 
 `1` indicates the mod is in its first major release, major releases mark large changes to the mod, normally centered around content
 
-`5` indicates the mod is in its fifth minor release of the 1st major release, minor releases mark alterations of balance and other 'under the hood' changes
+`5` indicates the mod is in its fifth minor release of the 1st major release, minor releases mark alterations of balance and other 'under the hood' changes as well as small content updates like small numbers of enchantments being added
 
 `3` indicates the mod is in its third 'patch' of the fifth minor release. Patches don't add anything new, only fix bugs
 
