@@ -14,6 +14,9 @@ Makes the player move faster when they have this enchantment. Under the hood, it
 
 # Weapons:
 
+## Aerial
+Acts like knockback but launches the target upwards instead
+
 ## Adrenalin
 If the use has less than 30% of their full health when they attack something, a futher 1.5x of damage will be applied. Can be applied to any weapons. This still needs massive balance changes, it is currently very op
 
