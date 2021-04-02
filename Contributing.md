@@ -1,6 +1,6 @@
 ## Language Contributions
 
-Language contributions are appreciated. More details on how to contribute will be added later
+Language contributions are appreciated. This project is using Crowdin translations, please find the project here to contribute: https://crowdin.com/project/excess-enchantments-fabric
 
 ## Code Contributions
 
