@@ -26,6 +26,11 @@ Aqua Aspect is like sharpness, smite etc. but for fire and end mobs (CustomEntit
 ## Butcher
 Butcher is like sharpness, smite etc. but for animals. The added damage is equal to `Level * 2.5`, the same as the sharpness enchantment.
 
+## Disarm
+10% chance the target will drop the stack in their hand when you attack them.
+
+Suggested by RDKRACZ
+
 ## Frost
 Frost gives the target slowness (with potency equal to `(level - 1) / 2` and duration equal to `20 * 2 * level`) it also causes the mob to trail snow for `20 * 2 * level` seconds using the custom `ISnowy` interface.
 
