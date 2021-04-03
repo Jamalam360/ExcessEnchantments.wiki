@@ -37,6 +37,11 @@ Frost gives the target slowness (with potency equal to `(level - 1) / 2` and dur
 ## Haphazard
 Haphazard is a fairly complex enchantment. Whenever the weapon it is applied to is used to attack something, it chooses an event from a list randomly. The documentation for these events are on a separate page labelled `Haphazard Events`
 
+## Strike
+4%/8%/12% chance that the target will be struck will lightning on attack.
+
+Suggested by RDKRACZ
+
 ## Vampire
 When the target is killed, the user gains `0.5 * level` health (player health is measured out of 20). This will likely be changed to give a percentage of the target's health to make it more balanced
 
