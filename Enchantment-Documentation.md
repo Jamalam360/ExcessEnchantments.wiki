@@ -27,7 +27,7 @@ Aqua Aspect is like sharpness, smite etc. but for fire and end mobs (CustomEntit
 Butcher is like sharpness, smite etc. but for animals. The added damage is equal to `Level * 2.5`, the same as the sharpness enchantment.
 
 ## Disarm
-2% chance the target will drop the stack in their hand when you attack them.
+5% chance the target will drop the stack in their hand when you attack them.
 
 Suggested by RDKRACZ
 
