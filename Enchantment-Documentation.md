@@ -1,5 +1,10 @@
 # Armor:
 
+## Emissive
+Emissive causes the entity to glow when they have a helmet enchanted with it equipped.
+
+Suggested by RDKRACZ
+
 ## Fire Strike (internally named FireThorns)
 Fire Strike acts like thorns but sets the target on fire for `level` seconds. Can be applied to any armor.
 
